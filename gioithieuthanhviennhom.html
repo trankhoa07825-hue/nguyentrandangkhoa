@@ -1,0 +1,97 @@
+ <!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách thành viên</title>
+ <style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(135deg, #6d0f1b, #8b1e2d);
+        margin: 0;
+        padding: 40px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffffff;
+        margin-bottom: 30px;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+
+    table {
+        width: 70%;
+        margin: auto;
+        border-collapse: collapse;
+        background: #ffffff;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    th, td {
+        padding: 14px 16px;
+        text-align: center;
+    }
+
+    th {
+        background: #8b1e2d; /* đỏ đô */
+        color: #ffffff;
+        text-transform: uppercase;
+        font-size: 14px;
+    }
+
+    tr {
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9f1f2;
+    }
+
+    tr:hover {
+        background-color: #f2dede;
+        transform: scale(1.01);
+    }
+
+    td {
+        color: #333;
+    }
+
+    tr:first-child th:first-child {
+        border-top-left-radius: 15px;
+    }
+    tr:first-child th:last-child {
+        border-top-right-radius: 15px;
+    }
+</style>
+ 
+</head>
+
+<body>
+
+<h1>DANH SÁCH THÀNH VIÊN NHÓM</h1>
+
+<table>
+    <tr>
+        <th>STT</th>
+        <th>Họ tên</th>
+        <th>Lớp</th>
+        <th>Nhiệm vụ</th>
+    </tr>
+    <tr>
+        <th>1</th>
+        <th>Nguyễn Đăng Khoa</th>
+        <th>12a<sup>1</sup></th>
+        <th>Thiết kế web</th>
+    </tr>
+    <tr>
+        <th>2</th>
+        <th>Trần Đăng Khoa</th>
+        <th>12a<sup>1</sup></th>
+        <th>Thiết kế web</th>
+    </tr>
+</table>
+
+</body>
+</html>
